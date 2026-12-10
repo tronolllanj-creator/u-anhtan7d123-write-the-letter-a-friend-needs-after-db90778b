@@ -4,7 +4,7 @@ import os
 
 letter = """Dear Sam,
 
-I heard about the memecoin drop. That sickening drop in your stomach? I know it well. We’ve all panic-bought the hype and watched our hard-earned cash evaporate into thin air. It hurts, and feeling stupid right now is totally normal. 
+I heard about the memecoin drop. I know how easy it is to get caught up in the hype and watch a stack vanish when everyone online is screaming about the next big thing. It hurts, and it's totally normal to feel foolish right now, but please don't be too hard on yourself.
 
 Here is the only thing worth holding onto: market tuition is expensive, but it only goes to waste if you don't learn from the pain. Don't try to win it back today. Just step away, breathe, and let the sting remind you that slow conviction always beats fast greed. You're going to be fine."""
 
